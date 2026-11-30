@@ -6,6 +6,15 @@ A machine learning-powered web application built with Python and Streamlit to pr
 
 💻 **GitHub Repository:** https://github.com/iamvictor-ce/Loan-Approval-Prediction-System
 
+## Application Screenshots
+
+
+### 1. Applicant Input Form
+![Applicant Input Form]("C:\Users\CHINEDU VICTOR\Desktop\streamlit_ml_app\screenshots\app interface_input form.jpeg")
+
+### 2. Prediction Result
+![Prediction Result]("C:\Users\CHINEDU VICTOR\Desktop\streamlit_ml_app\screenshots\prediction_result.jpeg")
+
 ---
 
 ## Project Overview
